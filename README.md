@@ -14,11 +14,16 @@ this is not an offer of access to the entire private Git repository.
 
 ## Release status
 
-**Nebel OS 1.5.1 Aurora** is available through the **Stable** update channel.
+**Nebel OS 1.5.6 Aurora** is available through the **Stable** update channel.
+The installer image contains the same system build (`20261126.1563`).
 
-- [Installer image](https://pub-b1313cdcc23d40dea4d423185bd9b5e4.r2.dev/nebel/nebel-1.5.1-Aurora.img.gz)
-- [SHA256](https://pub-b1313cdcc23d40dea4d423185bd9b5e4.r2.dev/nebel/nebel-1.5.1-Aurora.img.gz.sha256)
-- [Release notes / Примітки до випуску](https://github.com/Ga1dz1/nebel/releases/tag/1.5.1)
+- [Installer image](https://pub-b1313cdcc23d40dea4d423185bd9b5e4.r2.dev/nebel/nebel-1.5.6-Aurora.img.gz)
+- [SHA256](https://pub-b1313cdcc23d40dea4d423185bd9b5e4.r2.dev/nebel/nebel-1.5.6-Aurora.img.gz.sha256)
+- [Release notes / Примітки до випуску](https://github.com/Ga1dz1/nebel/releases/tag/1.5.6)
+
+Existing installations update to 1.5.6 through Stable and do not need to be
+reflashed. The previous installer image is still listed under
+[1.5.1](https://github.com/Ga1dz1/nebel/releases/tag/1.5.1).
 
 Bluetooth Controller Mode remains WIP. See the release notes for current
 model-specific limitations and installation notes.
