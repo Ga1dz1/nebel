@@ -22,8 +22,7 @@ The installer image contains the same system build (`20261126.1563`).
 - [Release notes / Примітки до випуску](https://github.com/Ga1dz1/nebel/releases/tag/1.5.6)
 
 Existing installations update to 1.5.6 through Stable and do not need to be
-reflashed. The previous installer image is still listed under
-[1.5.1](https://github.com/Ga1dz1/nebel/releases/tag/1.5.1).
+reflashed.
 
 Bluetooth Controller Mode remains WIP. See the release notes for current
 model-specific limitations and installation notes.
